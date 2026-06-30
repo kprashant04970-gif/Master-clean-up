@@ -1,0 +1,6 @@
+{
+  "name": "Master Clean AI",
+  "description": "Understand Your Storage. Optimize Your Device.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
